@@ -126,7 +126,7 @@ export const iRacingCarData: IrCarInfo[] = [
     carId: 26,
     abbrev: "C6R GT1",
     name: "Chevrolet Corvette C6.R GT1",
-    hasRainCapableTireTypes: false,
+    hasRainCapableTireTypes: true,
     hasMultipleDryTireTypes: false,
   },
   {
@@ -210,14 +210,14 @@ export const iRacingCarData: IrCarInfo[] = [
     carId: 39,
     abbrev: "ARX",
     name: "HPD ARX-01c",
-    hasRainCapableTireTypes: false,
+    hasRainCapableTireTypes: true,
     hasMultipleDryTireTypes: false,
   },
   {
     carId: 40,
     abbrev: "FGT",
     name: "Ford GT GT2",
-    hasRainCapableTireTypes: false,
+    hasRainCapableTireTypes: true,
     hasMultipleDryTireTypes: false,
   },
   {
@@ -371,12 +371,12 @@ export const iRacingCarData: IrCarInfo[] = [
     carId: 64,
     abbrev: "AM1",
     name: "Aston Martin DBR9 GT1",
-    hasRainCapableTireTypes: false,
+    hasRainCapableTireTypes: true,
     hasMultipleDryTireTypes: false,
   },
   {
     carId: 67,
-    abbrev: "MX16",
+    abbrev: "MX5",
     name: "Global Mazda MX-5 Cup",
     hasRainCapableTireTypes: true,
     hasMultipleDryTireTypes: false,
@@ -861,7 +861,7 @@ export const iRacingCarData: IrCarInfo[] = [
     carId: 144,
     abbrev: "FEVO",
     name: "Ferrari 488 GT3 Evo 2020",
-    hasRainCapableTireTypes: true,
+    hasRainCapableTireTypes: false,
     hasMultipleDryTireTypes: false,
   },
   {
@@ -896,7 +896,7 @@ export const iRacingCarData: IrCarInfo[] = [
     carId: 149,
     abbrev: "SR10",
     name: "Radical SR10",
-    hasRainCapableTireTypes: false,
+    hasRainCapableTireTypes: true,
     hasMultipleDryTireTypes: false,
   },
   {
@@ -1359,6 +1359,13 @@ export const iRacingCarData: IrCarInfo[] = [
     abbrev: "GEN4GN",
     name: "Gen 4 Grand National",
     hasRainCapableTireTypes: false,
+    hasMultipleDryTireTypes: false,
+  },
+  {
+    carId: 220,
+    abbrev: "LTMGT3",
+    name: "Lamborghini Temerario GT3",
+    hasRainCapableTireTypes: true,
     hasMultipleDryTireTypes: false,
   },
 ];
