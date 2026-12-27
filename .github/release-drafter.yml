@@ -4,44 +4,62 @@ tag-prefix: "v"
 
 categories:
   - title: ":lock: Security Issues"
-    labels: [security]
+    when:
+      label: security
 
   - title: ":rocket: Updates"
-    labels: [enhancement, feature, update]
+    when:
+      labels: [enhancement, feature, update]
 
   - title: ":bug: Bug Fixes"
-    labels: [bug, bugfix, fix]
+    when:
+      labels: [bug, bugfix, fix]
 
   - title: ":memo: Documentation"
-    labels: [documentation, docs]
+    when:
+      labels: [documentation, docs]
 
   - title: ":construction: Work in Progress"
-    labels: [wip, in-progress, incomplete, partial, hotfix]
+    when:
+      labels: [wip, in-progress, incomplete, partial, hotfix]
 
   - title: ":package: Dependencies"
-    labels: [dependencies, dependency]
+    when:
+      labels: [dependencies, dependency]
 
   - title: ":test_tube: Tests and Refactor"
-    labels: [refactoring, refactor, tests, testing]
+    when:
+      labels: [refactoring, refactor, tests, testing]
 
   - title: ":robot: CI/CD and Pipelines"
-    labels: [build, ci, pipeline]
+    when:
+      labels: [build, ci, pipeline]
 
-change-template: "- $TITLE — @$AUTHOR (#$NUMBER)"
+  - type: pre-exclude
+    when:
+      label: skip-changelog
+
+  - type: version-resolver
+    semver-increment: major
+    when:
+      label: major
+
+  - type: version-resolver
+    semver-increment: minor
+    when:
+      labels: [minor, feature, update, enhancement]
+
+  - type: version-resolver
+    semver-increment: patch
+
+change-template: "- $CHANGE_TITLE — @$CHANGE_AUTHOR ($CHANGE_REFERENCE)"
 change-title-escapes: '\<*_&' # You can add # and @ to disable mentions, and add ` to disable code blocks.
-version-resolver:
-  major:
-    labels: [major]
-  minor:
-    labels: [minor, feature, update, enhancement]
-  default: patch
-
-exclude-labels: [skip-changelog]
 
 template: |
   ## Here's What Changed
 
   $CHANGES
+
 
   ---
 
