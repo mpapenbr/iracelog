@@ -20,13 +20,10 @@ export const lapTimeString = (t: number): string => {
 };
 
 export const lapTimeStringTenths = (t: number): string => {
-  let work = t;
-  const minutes = Math.floor(t / 60);
-  work -= minutes * 60;
-  const seconds = Math.trunc(work);
-  work -= seconds;
-  const tenths = Math.round(work * 10);
-  return sprintf("%d:%02d.%1d", minutes, seconds, tenths);
+  const tenths = Math.round(t * 10);
+  const minutes = Math.floor(tenths / 600);
+  const seconds = Math.floor((tenths % 600) / 10);
+  return `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}.${tenths % 10}`;
 };
 /**
  * converts sec value in human readable string presentation MM:SS

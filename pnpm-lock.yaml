@@ -18,8 +18,8 @@ importers:
         specifier: ^4.3.12
         version: 4.3.12(graphql@17.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
       '@buf/mpapenbr_iracelog.bufbuild_es':
-        specifier: 2.12.0-20251019125030-8cb75f92a51d.1
-        version: 2.12.0-20251019125030-8cb75f92a51d.1(@bufbuild/protobuf@2.17.0)
+        specifier: 2.17.0-20270102085545-be0a28474aa5.1
+        version: 2.17.0-20270102085545-be0a28474aa5.1(@bufbuild/protobuf@2.17.0)
       '@bufbuild/protobuf':
         specifier: ^2.17.0
         version: 2.17.0
@@ -389,10 +389,10 @@ packages:
     resolution: {integrity: sha512-6zABk/ECA/QYSCQ1NGiVwwbQerUCZ+TQbp64Q3AgmfNvurHH0j8TtXa1qbShXA6qqkpAj4V5W8pP6mLe1mcMqA==}
     engines: {node: '>=18'}
 
-  '@buf/mpapenbr_iracelog.bufbuild_es@2.12.0-20251019125030-8cb75f92a51d.1':
-    resolution: {tarball: https://buf.build/gen/npm/v1/@buf/mpapenbr_iracelog.bufbuild_es/-/mpapenbr_iracelog.bufbuild_es-2.12.0-20251019125030-8cb75f92a51d.1.tgz}
+  '@buf/mpapenbr_iracelog.bufbuild_es@2.17.0-20270102085545-be0a28474aa5.1':
+    resolution: {tarball: https://buf.build/gen/npm/v1/@buf/mpapenbr_iracelog.bufbuild_es/-/mpapenbr_iracelog.bufbuild_es-2.17.0-20270102085545-be0a28474aa5.1.tgz}
     peerDependencies:
-      '@bufbuild/protobuf': ^2.12.0
+      '@bufbuild/protobuf': ^2.17.0
 
   '@bufbuild/protobuf@2.17.0':
     resolution: {integrity: sha512-hcPkSz6D7MiTU/5VBBhK+kxaYDoOdQ6yJRFJ3kS8Nydp+VZXfg1vrpABKPNod8bXMufsVCmiUJVIKFzCzta4uw==}
@@ -3929,7 +3929,7 @@ snapshots:
 
   '@bcoe/v8-coverage@1.0.2': {}
 
-  '@buf/mpapenbr_iracelog.bufbuild_es@2.12.0-20251019125030-8cb75f92a51d.1(@bufbuild/protobuf@2.17.0)':
+  '@buf/mpapenbr_iracelog.bufbuild_es@2.17.0-20270102085545-be0a28474aa5.1(@bufbuild/protobuf@2.17.0)':
     dependencies:
       '@bufbuild/protobuf': 2.17.0
 

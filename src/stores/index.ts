@@ -17,6 +17,7 @@ import { eventInfoSlice } from "./grpc/slices/eventInfoSlice";
 import { eventSnapshotDataSlice } from "./grpc/slices/eventSnapshotData";
 import { liveDataSlice } from "./grpc/slices/liveDataSlice";
 import { infoMessagesSlice } from "./grpc/slices/messagesSlice";
+import { pitTracksSlice } from "./grpc/slices/pitTracksSlice";
 import { predictSlice } from "./grpc/slices/predictSlice";
 import { raceGraphSlice } from "./grpc/slices/raceGraphSlice";
 import { raceloggerSettingsSlice } from "./grpc/slices/raceloggerSettingsSlice";
@@ -52,6 +53,7 @@ export const store = configureStore({
     eventSnapshots: eventSnapshotDataSlice.reducer,
     infoMessages: infoMessagesSlice.reducer,
     predict: predictSlice.reducer,
+    pitTracks: pitTracksSlice.reducer,
 
     carClasses: carClassesSlice.reducer,
     userSettings: combined,

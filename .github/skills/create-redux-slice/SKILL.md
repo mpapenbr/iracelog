@@ -1,8 +1,8 @@
 ---
 name: create-redux-slice
 description: "Create a new Redux Toolkit slice following iracelog project patterns with proper TypeScript typing, actions, and test setup"
+disable-model-invocation: true
 ---
-
 # Create Redux Slice
 
 Create a new Redux Toolkit slice for the iracelog project following established patterns.

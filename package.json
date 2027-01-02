@@ -9,7 +9,7 @@
     "@ant-design/icons": "^6.3.4",
     "@ant-design/plots": "^2.6.8",
     "@apollo/client": "^4.3.12",
-    "@buf/mpapenbr_iracelog.bufbuild_es": "2.12.0-20251019125030-8cb75f92a51d.1",
+    "@buf/mpapenbr_iracelog.bufbuild_es": "2.17.0-20270102085545-be0a28474aa5.1",
     "@bufbuild/protobuf": "^2.17.0",
     "@connectrpc/connect": "^2.4.1",
     "@connectrpc/connect-web": "^2.4.1",

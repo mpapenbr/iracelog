@@ -17,7 +17,7 @@ interface UserAuthComponentProps {
 export const UserAuthComponentMainMenu: React.FC<UserAuthComponentProps> = ({
   onLogin,
   onLogout,
-  pingIntervalMs = 30000,
+  pingIntervalMs = 60000,
 }) => {
   const userInfo = useAppSelector((state) => state.userInfo);
   const serverSettings = useAppSelector((state) => state.serverSettings);
@@ -37,7 +37,7 @@ export const UserAuthComponentMainMenu: React.FC<UserAuthComponentProps> = ({
         console.log("Ping failed:", err);
         return;
       }
-      console.log("Ping successful:", res);
+      // console.log("Ping successful:", res);
     });
   };
 
