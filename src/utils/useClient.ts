@@ -22,6 +22,7 @@ const createTransport = () => {
     : createConnectTransport({
         baseUrl: globalWamp.backendConfig.grpc.url,
         fetch: credentialedFetch,
+        useBinaryFormat: false,
       });
 };
 

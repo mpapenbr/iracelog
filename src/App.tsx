@@ -28,6 +28,7 @@ import {
   DashboardOutlined,
   DatabaseOutlined,
   InfoOutlined,
+  ScheduleOutlined,
   SearchOutlined,
   SettingOutlined,
 } from "@ant-design/icons";
@@ -44,6 +45,7 @@ import { Events } from "./pages/eventsPage";
 import { FakeLoaderPage } from "./pages/fakeLoader";
 import { Racelogger } from "./pages/raceloggerPage";
 import { Search } from "./pages/searchPage";
+import { StintPlanPage } from "./pages/stintPlanPage";
 import { ApplicationState, store, useAppDispatch, useAppSelector } from "./stores";
 import { updateLoginSupport } from "./stores/grpc/slices/serverSettingsSlice";
 import { resetUserInfo, updateUserInfo } from "./stores/grpc/slices/userInfoSlice";
@@ -190,6 +192,11 @@ const AppMenu: React.FC = () => {
       icon: <SearchOutlined />,
       label: "Search",
     },
+    {
+      key: "/plan",
+      icon: <ScheduleOutlined />,
+      label: "Plan",
+    },
 
     {
       key: "quicksettings",
@@ -237,7 +244,11 @@ const AppMenu: React.FC = () => {
       <Menu
         theme="dark"
         mode="horizontal"
-        selectedKeys={[location.pathname]}
+        selectedKeys={[
+          location.pathname === "/plan" || location.pathname.startsWith("/plan/")
+            ? "/plan"
+            : location.pathname,
+        ]}
         items={items}
         onClick={handleClick}
         style={{ flex: 1, minWidth: 0, background: "transparent" }}
@@ -365,6 +376,7 @@ const App: React.FC<{}> = () => {
                   <Route path="/racelogger" element={<Racelogger />} />
                   <Route path="/events" element={<Events />} />
                   <Route path="/search" element={<Search />} />
+                  <Route path="/plan/*" element={<StintPlanPage />} />
                   <Route path="/about" element={<About />} />
 
                   <Route path="/analysis/:eventKey">
